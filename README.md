@@ -71,4 +71,4 @@ Beschreibung lag bei 100 % (8/8 Treffer, 6/6 Near-Misses korrekt stumm). Details
 
 ## Lizenz
 
-MIT — siehe [LICENSE](LICENSE). © 2026 Mark Zimmermann.
+Privates Forschungs- und Schulungsprojekt. Für den Skill gilt die [MIT-Lizenz](LICENSE). © 2026 Mark Zimmermann.
